@@ -5,6 +5,13 @@
 
 A small app for splitting trip expenses between friends. Anyone in a group can pay for something, and the app shows who owes whom. Stack: Node.js + Express, MongoDB with Mongoose, JWT login, and React (Vite). All money is stored as integer paise and shown as rupees (₹900.00) in the UI.
 
+## Live demo
+
+- App: https://split-bills-git-main-shivkirar78-9727.vercel.app
+- API: https://split-bills-xuks.onrender.com
+
+The API runs on Render's free plan, so the first request after a while can take 30-50 seconds. The live demo uses MongoDB Atlas (free cluster). Local setup below uses a local MongoDB. Login with any demo user from the table below.
+
 ## Why MongoDB
 
 - I am most comfortable with it, and an expense fits naturally as one document with its `shares` array inside.
